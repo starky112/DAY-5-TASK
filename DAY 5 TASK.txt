@@ -1,0 +1,11 @@
+Q1)  Learn what attributes are in HTML. Explore how they provide extra information about elements (e.g., href, src, alt).
+ANS: In HTML attributes provide extra information about an element. example: <a href="link.hmtl">home</a>. here in thi9s given example href is an attribute which gives extra information of the element. In simple words HTML attributes are used to provide additional details about the elements.
+
+common HTML attributes:
+
+a) <a> tag is used to specify the link description. example: <a href="https://www.google.com">go to google</a>.
+
+b) <img> tag is used to represent a image. src attribute in img tag represents the particular image and alt attribute is used for alternative message if the image doesn't work. example: <img src="html.png" alt="a image">.
+
+
+ 
